@@ -30,14 +30,17 @@ Touch input	TTP223
 
 
 PCB
+
 Designed in KiCad. 2-layer, 150×100mm, manufactured by JLCPCB.
 
 
 Software
+
 Built with PlatformIO (Arduino framework) on ESP32.
 
 
 Libraries used:
+
 BluetoothA2DPSink for BT audio
 Arduino_GFX for display
 ESP-IDF I2S driver for audio output
